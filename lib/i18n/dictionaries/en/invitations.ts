@@ -72,7 +72,7 @@ export const invitations = {
     signIn: "Sign in",
     signUp: "Sign up",
     join: "Join the space",
-    error: "Unable to join the space (invalid invitation or space is full).",
+    error: "Unable to join the space (invalid invitation, space is full or invited email differs from your account).",
     goToDashboard: "Go to dashboard",
   },
 } as const;

@@ -72,7 +72,7 @@ export const invitations = {
     signIn: "Se connecter",
     signUp: "S'inscrire",
     join: "Rejoindre l'espace",
-    error: "Impossible de rejoindre l'espace (invitation invalide ou espace complet).",
+    error: "Impossible de rejoindre l'espace (invitation invalide, espace complet ou adresse e-mail différente de celle invitée).",
     goToDashboard: "Aller au tableau de bord",
   },
 } as const;
