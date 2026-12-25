@@ -29,5 +29,6 @@ Single-context repo — one `CONTEXT.md` + `docs/adr/` at the root. See `docs/ag
 - **CI/CD deploy targets**: Vercel (via `.github/workflows` and `VERCEL_*` secrets); Supabase project (via `SUPABASE_*` secrets). Scope any deploy command (`vercel deploy`, `supabase db push`) to this project's own target — never a shared/other org target.
 - **Sensitive data**: `.env.local` and any file holding personal/banking data — this app tracks personal budget & bank account data for the owner + 2–5 invited friends, each in an isolated space (RLS-enforced). Treat this as PII; never paste sample rows into a public issue, gist, or chat.
 - **Sensitive remote targets**: any namespace, host, or container whose name contains `prod` or `production` as a whole word/segment — treat as protected even without explicit tooling enforcement.
+- **Security**: read [`SECURITY.md`](SECURITY.md) before changing auth, access rights, API routes, migrations or file import.
 - **Primary use**: personal/hobby budget tracking web app, also serving as a freelance portfolio piece (see the `romain-personal-context` skill, `freelance-transition.md`, for the dual purpose).
 
